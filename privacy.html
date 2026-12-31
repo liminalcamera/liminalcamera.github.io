@@ -12,7 +12,7 @@
     <header>
         <span class="eyebrow">LIMINAL CAMERA / LEGAL</span>
         <h1>Privacy Policy</h1>
-        <p>Last updated December 29, 2026</p>
+        <p>Last updated December 31, 2026</p>
     </header>
 
     <section>
@@ -59,12 +59,17 @@
         and live camera previews.</p>
 
         <h3>Microphone</h3>
-        <p>Sound is off by default. Liminal requests microphone access when you enable sound for video recording. You can record silent video without this permission.</p>
+        <p>Starting with version 1.0.0 (build 20), sound is on by default for video. When you switch to video mode, Liminal asks for microphone permission if you have not already made a choice. You can mute the microphone before recording or deny permission and still record silent video. Earlier builds start with sound off and request permission when you turn it on.</p>
         <h3>Adding photos and videos</h3>
         <p>Liminal saves your shot in its own gallery first. To save a copy to Apple Photos, it requests add-only permission. This permission does not let Liminal browse your library.</p>
         <p>Automatic saving applies to new photos taken with the camera. Liminal adds videos and copies made in the editor to Apple Photos only when you choose Save to Photos. Turning off automatic saving leaves existing copies in place.</p>
         <p>If you deny the automatic save request, the shot stays in Liminal and the app turns off Auto-save photos. If a transfer fails, you can retry from the Liminal gallery.</p>
         <p>You can change or revoke permissions in iOS Settings. To resume automatic saving, allow additions in Settings and turn Auto-save photos back on in Liminal.</p>
+        <h3>Deleting linked copies from Apple Photos</h3>
+        <p>Starting with build 20, when Liminal saves a photo or video to Apple Photos, it stores a local identifier for that copy alongside the item on your device. These identifiers stay on your device and let Liminal find the copies it saved without browsing your library.</p>
+        <p>Only if you choose <strong>Delete from Liminal and Photos</strong> does Liminal request read and write access to Apple Photos. Liminal looks up only the linked copies of the selected item. Limited access works if all linked copies are available. If you deny access, a linked copy is unavailable, or you cancel the deletion in iOS, Liminal keeps its local item.</p>
+        <p>Confirming deletion removes the linked copies from Apple Photos. If you use iCloud Photos, the deletion can sync to your other devices. Once Apple Photos confirms deletion, Liminal removes its local item and editable source.</p>
+
         <h3>Importing and iCloud Photos</h3>
         <p>The iOS photo picker gives Liminal access only to items you select. Liminal keeps an imported photo in its gallery only if you save a copy. Apple may download a selected item from iCloud. If you use iCloud Photos, Apple may upload copies saved to Apple Photos and sync them across your devices.</p>
 
@@ -80,7 +85,8 @@
 
         <h2>6. Local Storage and Retention</h2>
         <p>Liminal keeps your gallery, editable source images, thumbnails, videos and saved presets in protected storage on your device. These files are excluded from device backups. The app also stores preferences such as your automatic saving choice locally.</p>
-        <p>Each saved edit has its own source copy. Delete gallery items individually. Deleting an item in Liminal leaves copies in Apple Photos intact. Deleting a copy in Apple Photos leaves the Liminal item intact.</p>
+        <p>Each saved edit has its own source copy. Choosing <strong>Delete from Liminal only</strong> removes the local item, its editable source and any stored links. The copies in Apple Photos remain. Deleting a copy directly in Apple Photos also leaves the Liminal item intact.</p>
+        <p>Manage imported originals, copies exported before build 20 and any other unlinked copies separately in Apple Photos. Liminal cannot remove copies you shared with other apps or people.</p>
         <p>Deleting the app removes its local gallery and presets. Export any media you wish to keep first. We have no server copy to restore.</p>
 
         <h2>7. Internet Connectivity</h2>
